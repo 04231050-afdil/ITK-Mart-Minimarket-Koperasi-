@@ -6,6 +6,10 @@ class Barang(
     fun getNama() = nama
     fun getHarga() = harga
     fun getStok() = stok
+
+    fun kurangiStok() {
+        if (stok > 0) stok--
+    }
 }
 
 class Pembeli(
@@ -17,8 +21,16 @@ class Pembeli(
     fun getNama() = nama
     fun getSaldo() = saldo
     fun getPoin() = poin
+
+    fun kurangiSaldo(jumlah: Int) {
+        saldo -= jumlah
+    }
+
+    fun tambahPoin() {
+        poin += 10
+    }
 }
 
 fun main() {
-    println("Program ITK-Mart dimulai")
+    println("Class + method siap")
 }
